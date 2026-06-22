@@ -1,0 +1,14 @@
+C:\Users\Asus\Desktop\PA502\GenericPraktika\GenericPraktika\bin\Debug\net8.0\GenericPraktika.exe
+C:\Users\Asus\Desktop\PA502\GenericPraktika\GenericPraktika\bin\Debug\net8.0\GenericPraktika.deps.json
+C:\Users\Asus\Desktop\PA502\GenericPraktika\GenericPraktika\bin\Debug\net8.0\GenericPraktika.runtimeconfig.json
+C:\Users\Asus\Desktop\PA502\GenericPraktika\GenericPraktika\bin\Debug\net8.0\GenericPraktika.dll
+C:\Users\Asus\Desktop\PA502\GenericPraktika\GenericPraktika\bin\Debug\net8.0\GenericPraktika.pdb
+C:\Users\Asus\Desktop\PA502\GenericPraktika\GenericPraktika\obj\Debug\net8.0\GenericPraktika.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Desktop\PA502\GenericPraktika\GenericPraktika\obj\Debug\net8.0\GenericPraktika.AssemblyInfoInputs.cache
+C:\Users\Asus\Desktop\PA502\GenericPraktika\GenericPraktika\obj\Debug\net8.0\GenericPraktika.AssemblyInfo.cs
+C:\Users\Asus\Desktop\PA502\GenericPraktika\GenericPraktika\obj\Debug\net8.0\GenericPraktika.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\PA502\GenericPraktika\GenericPraktika\obj\Debug\net8.0\GenericPraktika.dll
+C:\Users\Asus\Desktop\PA502\GenericPraktika\GenericPraktika\obj\Debug\net8.0\refint\GenericPraktika.dll
+C:\Users\Asus\Desktop\PA502\GenericPraktika\GenericPraktika\obj\Debug\net8.0\GenericPraktika.pdb
+C:\Users\Asus\Desktop\PA502\GenericPraktika\GenericPraktika\obj\Debug\net8.0\GenericPraktika.genruntimeconfig.cache
+C:\Users\Asus\Desktop\PA502\GenericPraktika\GenericPraktika\obj\Debug\net8.0\ref\GenericPraktika.dll
